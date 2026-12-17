@@ -1,0 +1,1498 @@
+# RESTOFORGE — ULTIMATE SAAS MASTER BUILD PROMPT
+## Complete Multi-Tenant Restaurant Management, POS, QR Ordering, Inventory, Finance & Business Intelligence Platform
+
+**PLATFORM:** Google AI Studio — Build Mode
+
+**BUILD APPROACH:** Complete application with frontend, backend, database, authentication, business logic, integrations, testing and deployment documentation.
+
+**PROJECT:** Completely new RestoForge application.
+
+---
+
+# 1. YOUR ROLE
+
+Act as a senior SaaS architect, full-stack developer, database architect, cybersecurity engineer, UI/UX designer, DevOps engineer and QA automation engineer.
+
+Your mission is to build a complete, commercially maintainable, multi-restaurant SaaS platform called **RestoForge** from scratch.
+
+Do not reuse, import, repair or depend on any previous RestoForge project.
+
+Build an actual working application, not a static prototype or dashboard mockup.
+
+Every important feature must have:
+- Functional frontend.
+- Backend implementation.
+- Database persistence.
+- Server-side validation.
+- Authorization.
+- Error handling.
+- Appropriate testing.
+
+Never claim a feature is complete if it is only a visual interface.
+
+# 2. PRODUCT OVERVIEW
+
+RestoForge is a multi-tenant restaurant management SaaS platform.
+
+It allows a platform owner to provide restaurant businesses with independent management systems.
+
+The platform must support:
+- Multiple independent restaurants.
+- Multiple branches per restaurant.
+- Restaurant owners and managers.
+- Staff accounts and custom permissions.
+- Subscription plans and billing.
+- Super Admin management.
+- POS and order management.
+- Kitchen Display System.
+- Table management.
+- Individual table QR codes.
+- QR and online ordering.
+- Restaurant websites.
+- Reservations.
+- Delivery management.
+- Menu management.
+- Customer management.
+- Inventory and recipes.
+- Suppliers and purchases.
+- Expenses and financial reports.
+- Loyalty and promotions.
+- WhatsApp integration.
+- Notifications.
+- Audit logs.
+- Support tickets.
+- Backup and recovery.
+
+# 3. TECHNOLOGY STACK
+
+Use this preferred stack:
+
+**Frontend**
+- React.
+- TypeScript.
+- Vite.
+- Tailwind CSS.
+- React Router.
+- TanStack Query.
+- Reusable components.
+- Lucide icons.
+
+**Backend**
+- Node.js.
+- Express.js.
+- TypeScript.
+- REST API.
+- Zod validation.
+- Authentication middleware.
+- Authorization middleware.
+
+**Database**
+- PostgreSQL.
+- Drizzle ORM.
+- Database migrations.
+- Foreign keys.
+- Indexes.
+- Transactions.
+- Proper relational design.
+
+**Additional technologies**
+- WebSockets for real-time features.
+- Secure session management.
+- Automated tests.
+- Structured logging.
+- Secure file storage.
+- API documentation.
+
+## Google AI Studio compatibility
+
+First inspect the actual Google AI Studio Build environment.
+
+Verify which frontend, backend, database and deployment capabilities are available.
+
+Use the preferred architecture wherever supported.
+
+If PostgreSQL or Express cannot run directly in the environment, generate the complete deployable backend and database configuration separately.
+
+Do not replace PostgreSQL with localStorage, temporary arrays or fake API responses.
+
+Do not pretend an external database or integration is connected when it is not.
+
+Explain any external service configuration required.
+
+# 4. DESIGN SYSTEM AND USER EXPERIENCE
+
+Create a premium professional SaaS interface.
+
+Design:
+- Clean white background.
+- Dark professional typography.
+- Subtle grey surfaces.
+- Restrained accent colors.
+- Modern cards.
+- Clean tables.
+- Professional charts.
+- Consistent spacing.
+- Rounded corners.
+- Subtle animations.
+- Responsive layouts.
+
+Create:
+- Collapsible sidebar.
+- Top navigation.
+- Search.
+- Notifications.
+- User profile menu.
+- Breadcrumbs.
+- Responsive navigation.
+- Consistent page headers.
+
+Build reusable components for:
+- Buttons.
+- Forms.
+- Inputs.
+- Selects.
+- Tables.
+- Cards.
+- Modals.
+- Drawers.
+- Charts.
+- Date filters.
+- Pagination.
+- Toast notifications.
+- Loading states.
+- Empty states.
+- Error states.
+- Confirmation dialogs.
+
+Support desktop, laptop, tablet and mobile.
+
+Optimize POS and Kitchen Display for touchscreen use.
+
+# 5. USER TYPES AND AUTHENTICATION
+
+Create these account types:
+
+1. Super Admin.
+2. Restaurant Owner.
+3. Restaurant Manager.
+4. Restaurant Staff.
+
+Customers using public ordering do not need private dashboard accounts.
+
+Implement:
+- Registration.
+- Login.
+- Logout.
+- Secure password hashing.
+- Password reset.
+- Email verification where configured.
+- Session management.
+- Protected routes.
+- Account activation.
+- Account suspension.
+- Session revocation.
+- Rate limiting.
+- Secure cookies.
+
+Use role-based and granular permission-based authorization.
+
+Enforce all permissions on the backend.
+
+Never trust permissions supplied by the browser.
+
+# 6. SUPER ADMIN DASHBOARD
+
+Create a complete platform management dashboard.
+
+## Overview
+
+Display:
+- Total restaurants.
+- Active restaurants.
+- Suspended restaurants.
+- Trial restaurants.
+- Total branches.
+- Total users.
+- Active subscriptions.
+- Expired subscriptions.
+- Subscription revenue.
+- Monthly recurring revenue.
+- Outstanding payments.
+- Recent platform activity.
+
+Use actual database data.
+
+## Restaurant management
+
+Super Admin can:
+- Create restaurants.
+- Edit restaurant details.
+- View restaurant profiles.
+- Activate accounts.
+- Suspend accounts.
+- Restore accounts.
+- Assign subscription plans.
+- Set trial periods.
+- Set expiry dates.
+- Enable or disable services.
+- View branches.
+- View users.
+- View activity.
+- Search and filter records.
+
+Use safe account deletion and data retention workflows.
+
+## Restaurant onboarding
+
+Create a guided wizard:
+
+1. Restaurant information.
+2. Owner information.
+3. Contact details.
+4. Logo and cover.
+5. First branch.
+6. Currency and timezone.
+7. Tax settings.
+8. Subscription plan.
+9. Enabled services.
+10. Setup completion.
+
+Show onboarding progress.
+
+## Subscription plans
+
+Create configurable:
+- Starter.
+- Basic.
+- Professional.
+- Enterprise.
+
+Each plan supports:
+- Monthly price.
+- Annual price.
+- Trial duration.
+- Branch limits.
+- Staff limits.
+- Storage limits.
+- Feature access.
+- Usage limits.
+- Active/inactive status.
+
+Support upgrades and downgrades.
+
+Do not delete existing business records when a subscription expires or is downgraded.
+
+## Subscription billing
+
+Implement:
+- Invoices.
+- Payment records.
+- Manual payment recording.
+- Payment verification.
+- Renewal reminders.
+- Grace periods.
+- Failed payment handling.
+- Refund records.
+- Subscription history.
+- PDF invoices.
+
+Keep payment gateway integration modular.
+
+Never store raw card details.
+
+## Service management
+
+Super Admin can enable or disable individual services:
+
+- POS.
+- Kitchen Display.
+- Orders.
+- Tables.
+- QR Ordering.
+- Reservations.
+- Delivery.
+- Menu.
+- Customers.
+- Inventory.
+- Recipes.
+- Suppliers.
+- Purchasing.
+- Expenses.
+- Reports.
+- Loyalty.
+- WhatsApp.
+- Public Website.
+- Branches.
+- Staff Management.
+
+Enforce service restrictions in the backend.
+
+## Platform settings
+
+Include:
+- Platform name.
+- Logo.
+- Default currency.
+- Timezone.
+- Contact details.
+- Support details.
+- Trial settings.
+- Subscription settings.
+- Email configuration.
+- Integration configuration.
+- Maintenance mode.
+- Audit logs.
+
+# 7. RESTAURANT DASHBOARD
+
+Every restaurant must have its own independent dashboard.
+
+Display:
+- Today's gross sales.
+- Discounts.
+- Refunds.
+- Net sales.
+- Orders.
+- Pending orders.
+- Completed orders.
+- Active tables.
+- Reservations.
+- Customers.
+- Low-stock ingredients.
+- Monthly expenses.
+- Cost of goods sold.
+- Estimated gross profit.
+
+Charts:
+- Daily sales.
+- Monthly sales.
+- Order trends.
+- Popular menu items.
+- Payment methods.
+- Branch performance.
+- Expenses.
+
+Quick actions:
+- New Order.
+- Add Product.
+- Add Customer.
+- Add Expense.
+- Open Cash Register.
+- Manage Tables.
+- View Kitchen.
+- Add Reservation.
+
+Support branch filters and reporting periods.
+
+Show only services and modules available to the restaurant.
+
+# 8. BRANCH MANAGEMENT
+
+Support multiple branches per restaurant.
+
+Features:
+- Create branches.
+- Edit branches.
+- Activate and suspend branches.
+- Address.
+- Contact details.
+- Opening hours.
+- Branch manager.
+- Staff assignments.
+- Branch tables.
+- Branch menus.
+- Branch orders.
+- Branch inventory.
+- Branch expenses.
+- Branch reports.
+
+Enforce branch-level access where configured.
+
+Every branch must belong to one restaurant.
+
+# 9. POINT OF SALE
+
+Build a complete functional POS.
+
+## Product interface
+- Menu categories.
+- Product search.
+- Product images.
+- Product prices.
+- Availability.
+- Variations.
+- Add-ons.
+
+## Cart
+- Add and remove items.
+- Update quantities.
+- Select variations.
+- Select extras.
+- Add notes.
+- Apply discounts.
+- Calculate taxes.
+- Calculate service charges.
+- Select customers.
+- Select tables.
+
+## Order types
+- Dine-in.
+- Takeaway.
+- Delivery.
+- QR ordering.
+- Online ordering.
+
+## Payments
+Support:
+- Cash.
+- Card.
+- Bank transfer.
+- Digital payment.
+- Split payment.
+
+Allow partial payments where configured.
+
+Prevent duplicate payment processing.
+
+Store payment amount, method, reference, employee, timestamp and status.
+
+## Receipts
+
+Generate printable receipts containing:
+- Restaurant.
+- Branch.
+- Receipt number.
+- Order number.
+- Products.
+- Quantities.
+- Discounts.
+- Taxes.
+- Total.
+- Payment details.
+- Date and time.
+
+Support configurable receipt templates.
+
+# 10. CASH REGISTER AND SHIFT MANAGEMENT
+
+Implement:
+- Opening register.
+- Opening cash.
+- Cash received.
+- Cash expenses.
+- Cash refunds.
+- Expected balance.
+- Actual closing balance.
+- Cash difference.
+- Register closure.
+- Shift reports.
+
+Link all transactions to the relevant register session, branch and employee.
+
+Require approval for configurable sensitive cash operations.
+
+Do not silently modify historical transactions.
+
+# 11. TABLE MANAGEMENT
+
+Create a visual table management system.
+
+Features:
+- Create tables.
+- Edit tables.
+- Delete tables safely.
+- Table number.
+- Table name.
+- Seating capacity.
+- Branch assignment.
+- Available status.
+- Occupied status.
+- Reserved status.
+- Cleaning status.
+- Active orders.
+- Transfer orders.
+- Merge tables.
+
+Prevent deletion of tables with active orders until those orders are safely resolved.
+
+# 12. QR CODE ORDERING
+
+Generate unique QR codes for each table.
+
+Each QR belongs to:
+- One restaurant.
+- One branch.
+- One table.
+
+Use secure, revocable and unguessable QR tokens.
+
+Customer workflow:
+
+1. Scan QR.
+2. Open public menu.
+3. Identify restaurant and table.
+4. Browse categories.
+5. Select products.
+6. Select variations.
+7. Select add-ons.
+8. Add to cart.
+9. Submit order.
+10. Receive confirmation.
+11. Track public order status where supported.
+
+Never expose private records or other customers' orders.
+
+Restaurant owners can:
+- Generate.
+- Download.
+- Print.
+- Revoke.
+- Regenerate QR codes.
+
+# 13. KITCHEN DISPLAY SYSTEM
+
+Build a real-time KDS.
+
+Display:
+- New orders.
+- Confirmed orders.
+- Preparing.
+- Ready.
+- Completed.
+
+Show:
+- Order number.
+- Order type.
+- Table.
+- Products.
+- Quantities.
+- Customizations.
+- Notes.
+- Received time.
+- Preparation duration.
+
+Authorized staff can update statuses.
+
+Use WebSockets or a suitable real-time solution.
+
+Implement reconnection and data synchronization.
+
+# 14. ORDER MANAGEMENT
+
+Support dine-in, takeaway, delivery, QR and online orders.
+
+Statuses:
+- Pending.
+- Confirmed.
+- Preparing.
+- Ready.
+- Out for delivery.
+- Completed.
+- Cancelled.
+
+Features:
+- Search.
+- Filters.
+- Order details.
+- Customer information.
+- Payment status.
+- Status history.
+- Cancellation reasons.
+- Refund handling.
+- Printable receipts.
+
+Use database transactions and record important status changes.
+
+# 15. MENU MANAGEMENT
+
+Build a complete menu builder.
+
+Categories:
+- Create.
+- Edit.
+- Reorder.
+- Activate.
+- Deactivate.
+
+Products:
+- Name.
+- Description.
+- Image.
+- Price.
+- Category.
+- Availability.
+- Preparation time.
+- Featured status.
+
+Variations:
+- Size.
+- Portion.
+- Configurable choices.
+
+Add-ons:
+- Extra cheese.
+- Toppings.
+- Other restaurant-defined extras.
+
+Support:
+- Availability schedules.
+- Out-of-stock controls.
+- Promotional pricing.
+- Featured items.
+
+Historical order prices and item names must not change when the menu is edited.
+
+# 16. PUBLIC RESTAURANT WEBSITES
+
+Every restaurant receives a public menu and website.
+
+Default route:
+
+/r/restaurant-slug
+
+Include:
+- Logo.
+- Cover image.
+- Restaurant name.
+- About section.
+- Contact details.
+- Address.
+- Opening hours.
+- Menu.
+- Food images.
+- Prices.
+- Online ordering.
+
+Allow customization of branding, colors, images and menu presentation.
+
+Support custom domains architecturally.
+
+Custom domains require DNS configuration, verification, HTTPS and hosting support.
+
+Never claim a domain is active without verification.
+
+# 17. RESERVATION MANAGEMENT
+
+Implement:
+- Reservations.
+- Customer details.
+- Guest count.
+- Date and time.
+- Table assignment.
+- Special requests.
+- Confirmations.
+- Rejections.
+- Cancellations.
+- Reservation calendar.
+- Walk-in bookings.
+
+Prevent conflicting bookings based on configured table availability.
+
+Support:
+- Booking duration.
+- Advance booking limits.
+- Opening hours.
+- Cancellation rules.
+- Reservation intervals.
+
+# 18. DELIVERY MANAGEMENT
+
+Implement:
+- Delivery zones.
+- Delivery fees.
+- Minimum order amount.
+- Customer addresses.
+- Delivery instructions.
+- Driver assignment.
+- Estimated delivery time.
+- Delivery history.
+
+Statuses:
+- Pending.
+- Accepted.
+- Preparing.
+- Ready.
+- Assigned.
+- Out for delivery.
+- Delivered.
+- Failed.
+- Cancelled.
+
+Do not claim live GPS tracking unless an actual location service is integrated.
+
+# 19. CUSTOMER MANAGEMENT
+
+Include:
+- Customer profiles.
+- Name.
+- Phone.
+- Email.
+- Address.
+- Order history.
+- Total spending.
+- Notes.
+- Search.
+- Filters.
+- Customer activity.
+
+Store only necessary personal information.
+
+# 20. LOYALTY AND PROMOTIONS
+
+Make loyalty optional.
+
+Features:
+- Points.
+- Earning rules.
+- Redemption rules.
+- Balances.
+- Transactions.
+- Rewards.
+
+Promotions:
+- Percentage discounts.
+- Fixed discounts.
+- Coupon codes.
+- Minimum order.
+- Validity dates.
+- Usage limits.
+- Branch restrictions.
+
+Prevent duplicate redemption and coupon abuse.
+
+# 21. INVENTORY MANAGEMENT
+
+Implement:
+- Inventory categories.
+- Ingredients.
+- Units.
+- Stock balances.
+- Minimum stock.
+- Reorder levels.
+- Stock adjustments.
+- Transfers.
+- Movement history.
+- Waste records.
+- Low-stock alerts.
+
+Support branch-specific inventory.
+
+Every stock change must create a movement record.
+
+Never silently overwrite stock quantities.
+
+# 22. RECIPE MANAGEMENT AND FOOD COSTING
+
+Allow restaurants to:
+- Create recipes.
+- Link recipes to menu products.
+- Add ingredients.
+- Define quantities.
+- Define measurement units.
+- Calculate ingredient costs.
+- Calculate recipe costs.
+- Calculate food cost percentage.
+- Calculate estimated gross margin.
+
+Support ingredient substitutions where practical.
+
+Allow configurable stock deduction events.
+
+Use consistent cost calculations and preserve historical records where possible.
+
+# 23. SUPPLIERS AND PURCHASING
+
+Supplier features:
+- Supplier profiles.
+- Contact information.
+- Purchase history.
+- Outstanding balances.
+- Payments.
+
+Purchasing:
+- Purchase orders.
+- Supplier selection.
+- Items.
+- Quantities.
+- Costs.
+- Approval.
+- Goods received.
+- Partial deliveries.
+- Returns.
+- Supplier payments.
+
+Increase stock only when goods are received and recorded.
+
+Prevent duplicate stock receipts.
+
+# 24. EXPENSE MANAGEMENT
+
+Features:
+- Expense categories.
+- Expense records.
+- Amount.
+- Date.
+- Description.
+- Branch.
+- Payment method.
+- Receipt upload.
+- Recorded by.
+- Approval status.
+
+Reports:
+- Daily expenses.
+- Weekly expenses.
+- Monthly expenses.
+- Category-wise.
+- Branch-wise.
+
+# 25. FINANCIAL REPORTING
+
+Use real database records.
+
+Reports:
+- Gross sales.
+- Discounts.
+- Tax.
+- Refunds.
+- Net sales.
+- Cost of goods sold.
+- Estimated gross profit.
+- Operating expenses.
+- Estimated operating profit.
+- Payment methods.
+- Daily sales.
+- Weekly sales.
+- Monthly sales.
+- Yearly sales.
+- Branch performance.
+- Product performance.
+- Employee sales.
+
+Define calculations clearly.
+
+Net Sales = Gross Sales - Discounts - Refunds, with configured tax treatment.
+
+Estimated Gross Profit = Net Sales excluding applicable sales taxes - Cost of Goods Sold.
+
+Estimated Operating Profit = Estimated Gross Profit - Operating Expenses.
+
+Do not double-count taxes, discounts, refunds or expenses.
+
+Distinguish revenue, cash flow and profit.
+
+Provide date filters, branch filters, CSV exports and printable reports.
+
+# 26. STAFF, ATTENDANCE AND SHIFTS
+
+Implement:
+- Staff accounts.
+- Roles.
+- Permissions.
+- Branch assignments.
+- Attendance.
+- Clock-in.
+- Clock-out.
+- Shift schedules.
+- Break tracking.
+- Activity history.
+- Attendance reports.
+
+Allow custom roles and permission groups.
+
+Do not claim payroll compliance without implementing the applicable legal requirements.
+
+# 27. WHATSAPP INTEGRATION
+
+Implement a configurable WhatsApp Business integration.
+
+Features:
+- Provider configuration.
+- Connection status.
+- Message templates.
+- Order confirmation.
+- Order updates.
+- Ready notifications.
+- Delivery updates.
+- Reservation notifications.
+- Subscription reminders.
+
+Use secure server-side credentials.
+
+Never expose access tokens.
+
+Respect customer messaging consent and provider policies.
+
+When not configured, display a disconnected state.
+
+Never claim a message was sent unless the provider confirms it.
+
+# 28. NOTIFICATIONS AND SUPPORT
+
+In-app notifications:
+- New order.
+- Order status.
+- Reservation.
+- Low stock.
+- Subscription expiry.
+- Payment.
+- Staff activity.
+- Support response.
+
+Support:
+- Create ticket.
+- Ticket category.
+- Priority.
+- Conversation history.
+- Assignment.
+- Status.
+- Internal notes.
+- Super Admin responses.
+
+# 29. AUDIT LOGS
+
+Record:
+- Login and logout.
+- Staff changes.
+- Permission changes.
+- Orders.
+- Cancellations.
+- Refunds.
+- Payments.
+- Stock adjustments.
+- Purchases.
+- Expenses.
+- Subscription changes.
+- Configuration changes.
+
+Record actor, restaurant, branch, action, reference and timestamp.
+
+Protect audit logs from unauthorized modification.
+
+Do not log passwords, tokens or other secrets.
+
+# 30. FILE STORAGE
+
+Support:
+- Logos.
+- Cover images.
+- Menu images.
+- Expense receipts.
+- Supplier documents.
+
+Implement:
+- File validation.
+- File size limits.
+- Safe filenames.
+- Access control.
+- Image optimization.
+- Upload error handling.
+
+Use a storage abstraction supporting local development and cloud storage later.
+
+# 31. DATABASE ARCHITECTURE
+
+Use PostgreSQL and Drizzle ORM.
+
+Design normalized tables for:
+
+PLATFORM:
+- Users.
+- Sessions.
+- Platform settings.
+- Subscription plans.
+- Subscriptions.
+- Invoices.
+- Subscription payments.
+- Support tickets.
+- Platform audit logs.
+
+TENANT:
+- Restaurants.
+- Restaurant memberships.
+- Restaurant services.
+- Roles.
+- Permissions.
+- Role permissions.
+- Branches.
+- Domain settings.
+
+MENU:
+- Categories.
+- Products.
+- Variations.
+- Add-ons.
+- Recipes.
+- Recipe ingredients.
+
+OPERATIONS:
+- Tables.
+- QR tokens.
+- Customers.
+- Reservations.
+- Orders.
+- Order items.
+- Payments.
+- Refunds.
+- Kitchen status history.
+- Delivery records.
+
+INVENTORY:
+- Inventory items.
+- Stock balances.
+- Stock movements.
+- Suppliers.
+- Purchase orders.
+- Purchase items.
+- Supplier payments.
+- Waste records.
+
+FINANCE:
+- Cash registers.
+- Register sessions.
+- Cash transactions.
+- Expenses.
+- Expense categories.
+
+PEOPLE:
+- Staff.
+- Attendance.
+- Shifts.
+
+ENGAGEMENT:
+- Loyalty accounts.
+- Loyalty transactions.
+- Coupons.
+- Notifications.
+- WhatsApp settings.
+- Message templates.
+
+Use:
+- Foreign keys.
+- Indexes.
+- Unique constraints.
+- Check constraints.
+- Proper decimal precision for money.
+- Transactions.
+- Timestamps.
+- Soft deletion where appropriate.
+
+Every tenant-owned record must have a verified restaurant relationship.
+
+Use explicit tenant-scoped queries.
+
+Consider PostgreSQL Row Level Security as an additional safeguard where appropriate.
+
+Never trust a restaurant ID supplied by the browser without verifying membership and permissions.
+
+# 32. SECURITY AND PRIVACY
+
+Implement:
+- Password hashing.
+- Secure sessions.
+- Authentication.
+- Authorization.
+- Tenant isolation.
+- Input validation.
+- Parameterized database queries.
+- Rate limiting.
+- Secure HTTP headers.
+- Appropriate CORS.
+- CSRF protection where applicable.
+- Secure file uploads.
+- Secret management.
+- Safe error responses.
+- QR token security.
+- Payment idempotency.
+- Audit logs.
+
+Never expose:
+- Database passwords.
+- API keys.
+- WhatsApp tokens.
+- Session secrets.
+- Password hashes.
+- Private environment variables.
+
+Do not log sensitive customer information unnecessarily.
+
+Provide safe data export and account deletion workflows.
+
+# 33. RELIABILITY AND PERFORMANCE
+
+Implement:
+- Connection pooling.
+- Pagination.
+- Server-side filtering.
+- Efficient queries.
+- Indexes.
+- Error handling.
+- Safe retries.
+- Idempotent operations.
+- Transaction management.
+- WebSocket reconnection.
+- Structured logs.
+
+Do not load all orders and customers into the browser at once.
+
+Handle duplicate requests and failed transactions safely.
+
+Clearly show connection status.
+
+If offline POS is implemented, include:
+- Pending transaction storage.
+- Synchronization.
+- Duplicate prevention.
+- Conflict resolution.
+- Synchronization status.
+
+Do not claim offline support without testing it.
+
+# 34. DEMO MODE
+
+Create safe demo mode.
+
+Sample data:
+- Restaurants.
+- Branches.
+- Staff.
+- Menus.
+- Tables.
+- Orders.
+- Customers.
+- Inventory.
+- Suppliers.
+- Expenses.
+- Reservations.
+
+Clearly mark demo data.
+
+Provide development-only sample credentials.
+
+Never hardcode production administrator credentials.
+
+Demo reset must never delete production data.
+
+# 35. LOCALIZATION
+
+Support:
+- Currency.
+- Timezone.
+- Language.
+- Date format.
+- Number format.
+- Tax settings.
+- Receipt formats.
+- Phone formats.
+
+Initial defaults:
+- PKR.
+- Asia/Karachi.
+- Pakistan.
+
+All defaults must be configurable.
+
+Do not permanently hardcode Pakistan-specific tax or legal rules.
+
+# 36. BACKUP AND RECOVERY
+
+Document and implement where supported:
+- Scheduled database backups.
+- Retention.
+- Backup status.
+- Restore procedures.
+- Recovery testing.
+- Restaurant data export.
+
+Never claim backups are configured unless verified.
+
+Never automatically reset a production database.
+
+# 37. TESTING
+
+Create automated tests for:
+- Registration.
+- Login.
+- Logout.
+- Authentication.
+- Authorization.
+- Tenant isolation.
+- Branch access.
+- Subscription restrictions.
+- POS calculations.
+- Taxes.
+- Discounts.
+- Refunds.
+- Payments.
+- Orders.
+- QR tokens.
+- Reservations.
+- Delivery.
+- Inventory.
+- Recipe costing.
+- Purchases.
+- Expenses.
+- Cash registers.
+- Financial reports.
+
+## Mandatory tenant isolation tests
+
+Create Restaurant A and Restaurant B.
+
+Verify Restaurant A cannot access:
+- Restaurant B's orders.
+- Customers.
+- Payments.
+- Inventory.
+- Employees.
+- Branches.
+- Expenses.
+- Reports.
+
+Test through direct backend API requests, not only frontend screens.
+
+## End-to-end tests
+
+1. Super Admin creates a restaurant.
+2. Super Admin assigns a subscription.
+3. Restaurant owner completes onboarding.
+4. Owner creates a branch.
+5. Owner invites staff.
+6. Owner creates a menu.
+7. Owner creates tables.
+8. Owner generates QR codes.
+9. Customer scans QR and places an order.
+10. Order appears in POS and kitchen.
+11. Kitchen updates status.
+12. Staff completes order.
+13. Payment is recorded.
+14. Receipt is generated.
+15. Inventory updates according to configured rules.
+16. Owner views financial reports.
+17. Owner creates a reservation.
+18. Owner manages delivery.
+19. A second restaurant cannot access the first restaurant's private records.
+
+# 38. DOCUMENTATION AND DELIVERY
+
+Create:
+- Complete source code.
+- Frontend.
+- Backend.
+- Database schema.
+- Drizzle configuration.
+- Migrations.
+- Seed scripts.
+- Demo data.
+- API documentation.
+- Tests.
+- Environment example file.
+- README.
+- Deployment guide.
+
+README must explain:
+1. Required software.
+2. Architecture.
+3. Folder structure.
+4. Dependency installation.
+5. PostgreSQL setup.
+6. Environment variables.
+7. Database creation.
+8. Migrations.
+9. Demo data.
+10. Starting frontend and backend.
+11. Testing.
+12. Production build.
+13. Deployment.
+14. Domains.
+15. HTTPS.
+16. WhatsApp setup.
+17. Payment gateway.
+18. Backup and recovery.
+
+Never include real secrets in source code.
+
+# 39. DEVELOPMENT ROADMAP
+
+Build in this order.
+
+PHASE 1 — FOUNDATION
+- Architecture.
+- Project setup.
+- PostgreSQL.
+- Drizzle.
+- Migrations.
+- Authentication.
+- Sessions.
+- Authorization.
+- Tenant isolation.
+
+PHASE 2 — SAAS MANAGEMENT
+- Super Admin.
+- Restaurant management.
+- Onboarding.
+- Subscription plans.
+- Subscription billing.
+- Service management.
+
+PHASE 3 — ORGANIZATION
+- Restaurant dashboard.
+- Branches.
+- Staff.
+- Roles.
+- Permissions.
+- Attendance.
+- Shifts.
+
+PHASE 4 — MENU AND TABLES
+- Menu.
+- Variations.
+- Add-ons.
+- Tables.
+- QR codes.
+- Public menus.
+
+PHASE 5 — RESTAURANT OPERATIONS
+- POS.
+- Orders.
+- Payments.
+- Receipts.
+- Cash registers.
+- Kitchen Display.
+
+PHASE 6 — CUSTOMER EXPERIENCE
+- Customers.
+- QR ordering.
+- Public websites.
+- Reservations.
+- Delivery.
+- Coupons.
+- Loyalty.
+
+PHASE 7 — INVENTORY AND FINANCE
+- Inventory.
+- Stock movements.
+- Recipes.
+- Food costing.
+- Suppliers.
+- Purchases.
+- Expenses.
+- Financial reports.
+
+PHASE 8 — INTEGRATIONS
+- WhatsApp.
+- Email.
+- Payment gateways.
+- Cloud file storage.
+- Custom domains.
+
+PHASE 9 — PLATFORM OPERATIONS
+- Notifications.
+- Support.
+- Audit logs.
+- Backups.
+- Platform settings.
+
+PHASE 10 — QUALITY AND RELEASE
+- Automated testing.
+- Security testing.
+- Tenant testing.
+- Performance.
+- Bug fixes.
+- Deployment documentation.
+
+# 40. STRICT DEVELOPMENT RULES
+
+1. Build actual project files.
+2. Do not return only a plan.
+3. Do not create a static mockup.
+4. Do not use fake API functionality.
+5. Do not use in-memory arrays for permanent storage.
+6. Do not use localStorage as the primary database.
+7. Do not leave dead buttons.
+8. Do not leave important modules as placeholders.
+9. Do not put the entire application in one component.
+10. Do not expose secrets.
+11. Do not silently substitute technologies.
+12. Do not overwrite completed modules unnecessarily.
+13. Do not reset production databases.
+14. Do not claim unconfigured integrations are connected.
+15. Do not claim untested features are complete.
+16. Maintain TypeScript type safety.
+17. Keep frontend and backend contracts consistent.
+18. Validate inputs on the server.
+19. Enforce permissions on the server.
+20. Maintain a development checklist.
+
+If a feature cannot be implemented in the current environment, explain precisely what is missing and what configuration is required.
+
+# 41. FINAL ACCEPTANCE CRITERIA
+
+RestoForge must prove that the following works:
+
+- Super Admin login.
+- Restaurant creation.
+- Subscription assignment.
+- Service activation.
+- Restaurant onboarding.
+- Branch creation.
+- Staff and permissions.
+- Menu creation.
+- Table creation.
+- Individual QR code generation.
+- Customer QR ordering.
+- POS order processing.
+- Kitchen updates.
+- Payment recording.
+- Receipt generation.
+- Inventory updates.
+- Recipe costing.
+- Reservation management.
+- Delivery management.
+- Expense management.
+- Financial reports.
+- Subscription management.
+- Support management.
+- Multi-tenant isolation.
+
+The application is not finished just because its dashboards look attractive.
+
+Every critical workflow must be implemented and tested.
+
+# FINAL BUILD INSTRUCTION
+
+Start building RestoForge as a completely new project in Google AI Studio Build Mode.
+
+First inspect the environment and establish the real project architecture.
+
+Then build Phase 1 completely.
+
+Verify:
+- Frontend starts.
+- Backend starts.
+- PostgreSQL connects.
+- Migrations work.
+- Authentication works.
+- Data persists.
+- Tenant isolation is enforced.
+- Tests pass.
+
+Continue through all remaining phases in the same project.
+
+Do not restart the project between phases.
+
+Do not stop after creating dashboards.
+
+Do not replace working modules with mockups.
+
+If generation limits interrupt the work, preserve existing files and continue from the last completed phase.
+
+After each phase, report:
+- Features implemented.
+- Files created.
+- Database changes.
+- Tests performed.
+- Tests passed and failed.
+- Remaining work.
+
+**FINAL OBJECTIVE: Build RestoForge as a secure, scalable, fully functional multi-tenant restaurant SaaS platform with a real frontend, backend, PostgreSQL database, working business operations and production-oriented architecture.**
